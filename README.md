@@ -18,6 +18,10 @@ I'm a computational scientist specializing in bioinformatics with a passion for 
 
 ## 🚀 Featured Projects
 
+### [LLM Sycophancy Evaluation code](https://github.com/adihusky99/LLM-Sycophancy-Evaluation)
+
+Evaluating Sycophancy in 3 LLM models, Gemini 3.5 Flash, Llama-3.1-8B, BioMistral-7B. Cannot go more in detail here yet. 
+
 ### 🦠 [COVID-19 Bayesian Network & Epidemic Spread Simulator](https://github.com/adihusky99/Bayesian-and-Dijkstra-network-Covid-19-contact-tracing-model)
 Probabilistic inference model using a Bayesian Network DAG to estimate COVID-19 likelihood from symptoms, test results, and exposure history, combined with a Dijkstra-inspired BFS epidemic spread simulation across a 200-node clustered contact graph.
 
